@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YOJNA MITRA – One Portal, Every Yojna</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari&family=Noto+Sans+Gujarati&display=swap" rel="stylesheet">
+<script>(function(){var m='light';try{m=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}document.documentElement.dataset.theme=m;document.documentElement.dataset.bsTheme=m})();</script><link rel="stylesheet" href="styles.css">
+</head><body><div id="bg3d" aria-hidden="true"></div><div id="scrollbar3d" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lotus" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="5" ry="13"/><ellipse cx="24" cy="26" rx="5" ry="12" transform="rotate(-38 24 40)"/><ellipse cx="24" cy="26" rx="5" ry="12" transform="rotate(38 24 40)"/><ellipse cx="24" cy="28" rx="4.5" ry="10" transform="rotate(-68 24 41)"/><ellipse cx="24" cy="28" rx="4.5" ry="10" transform="rotate(68 24 41)"/><path d="M6 42Q24 47 42 42"/></symbol>
+<symbol id="diya" viewBox="0 0 48 48"><path d="M7 28Q24 48 41 28Z"/><path d="M24 5Q34 15 24 25Q14 15 24 5Z"/><path d="M24 25V28M15 43H33"/></symbol>
+<symbol id="paisley" viewBox="0 0 48 48"><path d="M32 5C15 5 7 22 13 35C19 46 37 43 39 30C41 20 32 14 26 20C22 24 26 30 31 28"/><circle cx="33" cy="11" r="1.6"/></symbol>
+<symbol id="mandala" viewBox="0 0 48 48"><circle cx="24" cy="24" r="3.5"/><circle cx="24" cy="24" r="20"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(0 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(45 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(90 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(135 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(180 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(225 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(270 24 24)"/><ellipse cx="24" cy="12" rx="3.5" ry="7" transform="rotate(315 24 24)"/></symbol>
+<symbol id="feather" viewBox="0 0 48 48"><path d="M9 43C20 35 30 22 38 5"/><ellipse cx="33" cy="15" rx="5" ry="9" transform="rotate(28 33 15)"/><path d="M19 36L10 32M25 29L14 22M30 22L22 13M20 34L29 41M26 28L37 33"/></symbol>
+<symbol id="arch" viewBox="0 0 48 48"><path d="M9 43V25C9 15 18 11 24 4C30 11 39 15 39 25V43Z"/><path d="M16 43V28C16 22 21 19 24 14C27 19 32 22 32 28V43"/></symbol></defs></svg><div class="stripe"></div>
+<div class="topbar"><div class="container d-flex justify-content-between"><span><i class="bi bi-info-circle"></i> Demonstration project. Not an official government website.</span><span class="d-none d-md-inline"><i class="bi bi-envelope"></i> help@yojnamitra.example</span></div></div>
+<nav class="navbar navbar-expand-lg nav-ym sticky-top"><div class="container">
+ <a class="brand" href="#top"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#FF9933" stroke-width="2"/><circle cx="12" cy="12" r="2.5" fill="#138808"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" stroke="#fff" stroke-width="1"/></svg></span>YOJNA MITRA</a>
+ <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nv" aria-label="Menu"><i class="bi bi-list fs-2"></i></button>
+ <div id="nv" class="collapse navbar-collapse"><ul class="navbar-nav me-auto ms-lg-3">
+  <li class="nav-item"><a class="nav-link" href="#schemes" data-i="schemes" data-ic="bi-bank"></a></li>
+  <li class="nav-item"><a class="nav-link" href="#bills" data-i="bills" data-ic="bi-receipt"></a></li>
+  <li class="nav-item"><a class="nav-link" href="#mydocs" data-i="md_nav" data-ic="bi-shield-check"></a></li>
+   <li class="nav-item"><a class="nav-link" href="#faq" data-i="faq" data-ic="bi-question-circle"></a></li></ul>
+  <div class="d-flex flex-wrap align-items-center gap-2 py-2">
+  <label class="langbox"><i class="bi bi-translate"></i><select id="lang" class="form-select form-select-sm" aria-label="Language"></select></label>
+  <div id="themeseg" class="seg" role="group" aria-label="Colour mode"><button type="button" data-t="light" title="Light mode" aria-label="Light mode"><i class="bi bi-sun-fill"></i></button><button type="button" data-t="dark" title="Dark mode" aria-label="Dark mode"><i class="bi bi-moon-stars-fill"></i></button></div>
+  <button id="acc" class="btn btn-line btn-sm" aria-pressed="false"><i class="bi bi-universal-access"></i> <span data-i="access"></span></button>
+  <span id="guest"><button class="btn btn-line btn-sm me-1" data-bs-toggle="modal" data-bs-target="#authM" onclick="authMode('login')" data-i="login" data-ic="bi-box-arrow-in-right"></button><button class="btn btn-saf btn-sm" data-bs-toggle="modal" data-bs-target="#authM" onclick="authMode('reg')" data-i="register" data-ic="bi-person-plus"></button></span>
+  <span id="usr" class="d-none"><i class="bi bi-person-circle"></i> <b id="uname"></b> <button class="btn btn-line btn-sm ms-2" onclick="logout()" data-i="logout" data-ic="bi-box-arrow-right"></button></span></div></div></div></nav>
+
+<header class="hero" id="top"><div class="container"><div class="row align-items-center g-5">
+ <div class="col-lg-6">
+  <h1 data-i="h1"></h1><p class="lead my-4" data-i="sub"></p>
+  <div class="searchbox mb-4"><i class="bi bi-search ms-2 text-muted"></i><input id="hq" class="form-control" aria-label="Search">
+   <button class="btn btn-line" id="mic" aria-label="Voice search"><i class="bi bi-mic"></i></button><button class="btn btn-navy" onclick="heroSearch()" aria-label="Search"><i class="bi bi-arrow-right"></i></button></div>
+  <a href="#schemes" class="btn btn-saf btn-lg me-2" data-i="explore" data-ic="bi-compass"></a>
+  <button class="btn btn-line btn-lg" data-bs-toggle="modal" data-bs-target="#authM" onclick="authMode('reg')" data-i="regnow" data-ic="bi-person-plus-fill"></button></div>
+ <div class="col-lg-6"><div class="heroart"><svg id="flag" class="flag" viewBox="0 0 290 240" role="img" aria-label="Indian national flag, waving"><line x1="10" y1="10" x2="10" y2="238" stroke="#8d99a8" stroke-width="5" stroke-linecap="round"/><circle cx="10" cy="8" r="6.5" fill="#c9a227"/><g id="fg" transform="translate(14 24)"></g></svg><svg class="mot c2 dy" aria-hidden="true"><use href="#diya"/></svg><svg class="mot c3 pz" aria-hidden="true"><use href="#paisley"/></svg><div class="orbit" role="img" aria-label="Symbols for schemes, electricity, gas, water, documents and notifications around the Ashoka Chakra"><span class="ring"></span><span class="hub"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#000080" stroke-width="4"/><circle cx="50" cy="50" r="7" fill="#000080"/><g stroke="#000080" stroke-width="2"><line x1="56.0" y1="50.0" x2="90.0" y2="50.0"/><line x1="55.8" y1="51.6" x2="88.6" y2="60.4"/><line x1="55.2" y1="53.0" x2="84.6" y2="70.0"/><line x1="54.2" y1="54.2" x2="78.3" y2="78.3"/><line x1="53.0" y1="55.2" x2="70.0" y2="84.6"/><line x1="51.6" y1="55.8" x2="60.4" y2="88.6"/><line x1="50.0" y1="56.0" x2="50.0" y2="90.0"/><line x1="48.4" y1="55.8" x2="39.6" y2="88.6"/><line x1="47.0" y1="55.2" x2="30.0" y2="84.6"/><line x1="45.8" y1="54.2" x2="21.7" y2="78.3"/><line x1="44.8" y1="53.0" x2="15.4" y2="70.0"/><line x1="44.2" y1="51.6" x2="11.4" y2="60.4"/><line x1="44.0" y1="50.0" x2="10.0" y2="50.0"/><line x1="44.2" y1="48.4" x2="11.4" y2="39.6"/><line x1="44.8" y1="47.0" x2="15.4" y2="30.0"/><line x1="45.8" y1="45.8" x2="21.7" y2="21.7"/><line x1="47.0" y1="44.8" x2="30.0" y2="15.4"/><line x1="48.4" y1="44.2" x2="39.6" y2="11.4"/><line x1="50.0" y1="44.0" x2="50.0" y2="10.0"/><line x1="51.6" y1="44.2" x2="60.4" y2="11.4"/><line x1="53.0" y1="44.8" x2="70.0" y2="15.4"/><line x1="54.2" y1="45.8" x2="78.3" y2="21.7"/><line x1="55.2" y1="47.0" x2="84.6" y2="30.0"/><line x1="55.8" y1="48.4" x2="88.6" y2="39.6"/></g></svg></span><span class="sym " style="left:50.0%;top:10.0%" title="Government Yojnas"><i class="bi bi-bank"></i></span><span class="sym o" style="left:84.6%;top:30.0%" title="Electricity"><i class="bi bi-lightning-charge"></i></span><span class="sym o" style="left:84.6%;top:70.0%" title="Gas"><i class="bi bi-fire"></i></span><span class="sym n" style="left:50.0%;top:90.0%" title="Water"><i class="bi bi-droplet"></i></span><span class="sym n" style="left:15.4%;top:70.0%" title="Documents"><i class="bi bi-folder2-open"></i></span><span class="sym " style="left:15.4%;top:30.0%" title="Notifications"><i class="bi bi-bell"></i></span></div></div></div></div></div></header>
+
+<section class="stats py-3"><div class="container"><div class="row text-center g-3">
+ <div class="col-6 col-md-3"><i class="bi bi-translate"></i><div class="small">Languages</div></div><div class="col-6 col-md-3"><i class="bi bi-grid-3x3-gap"></i><div class="small">Scheme categories</div></div>
+ <div class="col-6 col-md-3"><i class="bi bi-receipt-cutoff"></i><div class="small">Utility bills</div></div><div class="col-6 col-md-3"><i class="bi bi-file-earmark-text"></i><div class="small">Document types</div></div></div></div></section>
+
+<main class="container">
+ <section class="sec"><div class="row g-3">
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="go('schemes')"><span class="ico"><i class="bi bi-bank"></i></span><h5 data-i="s_y"></h5></button></div>
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="openBill('Electricity')"><span class="ico o"><i class="bi bi-lightning-charge"></i></span><h5 data-i="s_e"></h5></button></div>
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="openBill('Gas')"><span class="ico o"><i class="bi bi-fire"></i></span><h5 data-i="s_g"></h5></button></div>
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="openBill('Water')"><span class="ico n"><i class="bi bi-droplet"></i></span><h5 data-i="s_w"></h5></button></div>
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="go('docs')"><span class="ico n"><i class="bi bi-folder2-open"></i></span><h5 data-i="s_d"></h5></button></div>
+  <div class="col-md-6 col-lg-4"><button class="svc" onclick="go('notif')"><span class="ico"><i class="bi bi-bell"></i></span><h5 data-i="s_n"></h5></button></div>
+   <div class="col-12"><button class="mdban" onclick="go('mydocs')"><span class="ico"><i class="bi bi-shield-check"></i></span><span><h5 data-i="md_title"></h5><small data-i="md_banner"></small></span><i class="bi bi-arrow-right-circle fs-3 ms-auto"></i></button></div></div></section>
+
+ <section id="schemes" class="sec"><div class="sec-h"><svg class="mot c1" aria-hidden="true"><use href="#lotus"/></svg><h2 data-i="schemes"></h2><div class="alert alert-warning py-2 mb-0 mt-2" data-i="sampleNote" data-ic="bi-exclamation-triangle"></div></div>
+  <div class="row g-2 mb-4"><div class="col-md-5"><input id="q" class="form-control" oninput="render()" aria-label="Search schemes"></div>
+   <div class="col-md-4"><select id="cat" class="form-select" onchange="render()"></select></div>
+   <div class="col-md-3"><select id="who" class="form-select" onchange="render()"><option value="">All</option><option value="farmer">Farmers</option><option value="senior">Senior citizens</option><option value="woman">Women</option><option value="student">Students</option></select></div></div>
+  <div id="list" class="row g-4"></div>
+  <div id="empty" class="text-center text-muted py-5 d-none"><i class="bi bi-search display-4"></i><p class="mt-2" data-i="none"></p></div>
+  <div id="recent" class="mt-4 small text-muted"></div></section>
+
+ <section class="sec"><svg class="mot c2" aria-hidden="true"><use href="#diya"/></svg><h2 class="sec-h">How Yojna Mitra works</h2><div class="row g-4">
+  <div class="col-md-3 step"><span class="n"><i class="bi bi-person-plus"></i></span><div><b>Register</b><br><span class="text-muted">Create a free account in your language.</span></div></div>
+  <div class="col-md-3 step"><span class="n"><i class="bi bi-search"></i></span><div><b>Find schemes</b><br><span class="text-muted">Search and filter by need.</span></div></div>
+  <div class="col-md-3 step"><span class="n"><i class="bi bi-folder-check"></i></span><div><b>Keep documents ready</b><br><span class="text-muted">Upload once, reuse often.</span></div></div>
+  <div class="col-md-3 step"><span class="n"><i class="bi bi-box-arrow-up-right"></i></span><div><b>Apply and pay</b><br><span class="text-muted">Go to the official site, pay bills here.</span></div></div></div></section>
+
+ <section id="bills" class="sec"><svg class="mot c3" aria-hidden="true"><use href="#paisley"/></svg><h2 class="sec-h" data-i="bills"></h2><div class="card-ym"><p data-i="billNote"></p>
+  <div class="d-flex gap-2 flex-wrap"><button class="btn btn-grn" onclick="openBill('Electricity')" data-i="s_e" data-ic="bi-lightning-charge"></button><button class="btn btn-grn" onclick="openBill('Gas')" data-i="s_g" data-ic="bi-fire"></button><button class="btn btn-grn" onclick="openBill('Water')" data-i="s_w" data-ic="bi-droplet"></button></div>
+  <h6 class="mt-4" data-i="history" data-ic="bi-clock-history"></h6><div id="hist" class="table-responsive"></div></div></section>
+
+ <section id="mydocs" class="sec"><svg class="mot c3" aria-hidden="true"><use href="#mandala"/></svg><h2 data-i="md_title"></h2><p class="text-muted sec-h mb-3" data-i="md_sub"></p>
+  <div class="card-ym mdwrap" id="mdBox" aria-live="polite"></div>
+  <div class="card-ym mdwrap mt-4" id="mdMan"></div></section>
+
+  <section id="docs" class="sec"><svg class="mot c4" aria-hidden="true"><use href="#mandala"/></svg><h2 class="sec-h" data-i="s_d"></h2><div class="card-ym"><div class="row g-2 mb-3">
+  <div class="col-md-4"><select id="dcat" class="form-select"><option>Aadhaar Card</option><option>PAN Card</option><option>Voter ID</option><option>Income Certificate</option><option>Caste Certificate</option><option>Residence Certificate</option><option>Bank Passbook</option><option>Educational Certificates</option><option>Passport-size Photograph</option></select></div>
+  <div class="col-md-5"><input id="dfile" type="file" class="form-control" accept=".pdf,.jpg,.jpeg,.png"></div><div class="col-md-3"><button class="btn btn-grn w-100" onclick="upDoc()" data-i="upload" data-ic="bi-cloud-upload"></button></div></div>
+  <div id="dlist"></div><small class="text-muted" data-i="docNote"></small></div></section>
+
+ <section id="notif" class="sec"><svg class="mot c5" aria-hidden="true"><use href="#feather"/></svg><h2 class="sec-h" data-i="s_n"></h2><div id="nlist" class="card-ym"></div></section>
+
+ <section id="faq" class="sec"><svg class="mot c6" aria-hidden="true"><use href="#arch"/></svg><h2 class="sec-h" data-i="faq"></h2><div class="accordion" id="fa">
+  <div class="accordion-item"><h3 class="accordion-header fs-6"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f1"><i class="bi bi-patch-check me-2"></i>Is the scheme information official?</button></h3><div id="f1" class="accordion-collapse collapse" data-bs-parent="#fa"><div class="accordion-body">Entries are marked Sample or Verified. Always confirm on the official website before applying.</div></div></div>
+  <div class="accordion-item"><h3 class="accordion-header fs-6"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2"><i class="bi bi-wallet2 me-2"></i>Are bill payments real?</button></h3><div id="f2" class="accordion-collapse collapse" data-bs-parent="#fa"><div class="accordion-body">In this demo no money moves. A live version needs a payment gateway's sandbox first, then production.</div></div></div></div></section>
+</main>
+<div class="frieze" aria-hidden="true"></div>
+<footer class="py-4"><div class="container d-flex flex-wrap justify-content-between gap-2 small"><span>© YOJNA MITRA · One Portal, Every Yojna</span><span class="d-flex gap-3"><span><i class="bi bi-shield-lock me-1"></i>Privacy</span><span><i class="bi bi-file-text me-1"></i>Terms</span><span><i class="bi bi-life-preserver me-1"></i>Help</span></span></div></footer>
+
+<div class="modal fade" id="sM" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 id="sT" class="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body" id="sB"></div><div class="modal-footer"><button id="sSave" class="btn btn-line"></button><a id="sApply" class="btn btn-saf" target="_blank" rel="noopener noreferrer"></a></div></div></div></div>
+<div class="modal fade" id="bM" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 id="bT" class="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="alert alert-info py-2 small">Demo mode: no real payment is made.</div>
+<label class="form-label"><i class="bi bi-building me-2"></i>Provider</label><select id="bP" class="form-select mb-2"></select><label class="form-label"><i class="bi bi-hash me-2"></i>Consumer number</label><input id="bC" class="form-control mb-2" inputmode="numeric" maxlength="14"><label class="form-label"><i class="bi bi-currency-rupee me-2"></i>Amount (₹)</label><input id="bA" class="form-control mb-2" type="number" min="1"><label class="form-label"><i class="bi bi-credit-card me-2"></i>Payment method</label><select id="bM2" class="form-select"><option>UPI</option><option>Net banking</option><option>Card (gateway-hosted page)</option></select><div id="bE" class="text-danger mt-2"></div></div><div class="modal-footer"><button class="btn btn-grn" onclick="pay()"><i class="bi bi-shield-check me-2"></i>Pay (demo)</button></div></div></div></div>
+<div class="modal fade" id="authM" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 id="aT" class="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div id="aE" class="text-danger mb-2"></div>
+<div id="rg"><label class="form-label" data-i="fname" data-ic="bi-person"></label><input id="aN" class="form-control mb-2" maxlength="100"><label class="form-label" data-i="fmob" data-ic="bi-phone"></label><input id="aM" class="form-control mb-2" maxlength="10" inputmode="numeric"></div>
+<label class="form-label" data-i="femail" data-ic="bi-envelope"></label><input id="aEm" type="email" class="form-control mb-2"><label class="form-label" data-i="fpass" data-ic="bi-lock"></label><input id="aP" type="password" class="form-control mb-2"><div id="rg2"><label class="form-label" data-i="fconf" data-ic="bi-shield-lock"></label><input id="aP2" type="password" class="form-control"></div>
+<small class="text-muted d-block mt-2">Demo only: accounts are stored in this browser.</small></div><div class="modal-footer"><button class="btn btn-grn" onclick="doAuth()" id="aGo"></button></div></div></div></div>
+<div class="modal fade" id="dvM" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 id="dvT" class="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body dvbig" id="dvB"></div><div class="modal-footer"><button class="btn btn-line" id="dvP"></button><button class="btn btn-line text-danger" id="dvD"></button></div></div></div></div>
+<div class="modal fade" id="mmM" tabindex="-1"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" data-i="md_add" data-ic="bi-cloud-upload"></h5><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body">
+<label class="form-label" for="mmT">Document type</label><select id="mmT" class="form-select mb-2"></select><div id="mmF"></div>
+<label class="form-label mt-2" for="mmFile">Scan or photo (optional, JPG / PNG / PDF, up to 1.5 MB)</label><input id="mmFile" type="file" class="form-control" accept=".pdf,.jpg,.jpeg,.png">
+<div class="text-danger small mt-2" id="mmE" role="alert"></div><small class="text-muted d-block mt-2">Saved only in this browser (demo). Do not upload documents you are not comfortable keeping on this device.</small></div>
+<div class="modal-footer"><button class="btn btn-grn" id="mmS" onclick="mmSave()"></button></div></div></div></div>
+<div class="modal fade" id="cfM" tabindex="-1" aria-labelledby="cfT"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-body p-4"><h5 id="cfT" class="mb-2"></h5><p class="text-muted mb-4" id="cfP"></p><div class="d-flex justify-content-end gap-2"><button type="button" class="btn btn-line" data-bs-dismiss="modal">Cancel</button><button type="button" class="btn btn-danger" id="cfOk"></button></div></div></div></div></div>
+<div id="rcpt" class="p-5"></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="toast" class="toast text-bg-dark"><div class="toast-body" id="tb"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body></html>
